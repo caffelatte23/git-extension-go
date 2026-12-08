@@ -72,7 +72,7 @@ func (m model) Update(msg tea.Msg) (tea.Model, tea.Cmd) {
 
 func (m model) View() tea.View {
 	// The header
-	s := "What should we buy at the market?\n\n"
+	s := "Select target branch:\n"
 
 	// Iterate over our choices
 	for i, choice := range m.choices {
@@ -86,7 +86,7 @@ func (m model) View() tea.View {
 		// Is this choice selected?
 		checked := " " // not selected
 		if _, ok := m.selected[i]; ok {
-			checked = "x" // selected!
+			checked = "✓" // selected!
 		}
 
 		// Render the row
